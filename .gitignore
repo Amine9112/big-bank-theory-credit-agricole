@@ -1,0 +1,14 @@
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Environnements
+.env
+.env.*
+
+# Logs
+*.log
+
+# Fichiers temporaires
+*.tmp
+*.bak
